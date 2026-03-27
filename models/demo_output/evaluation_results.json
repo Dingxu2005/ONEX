@@ -1,0 +1,17 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "true_positive": 4,
+  "false_positive": 0,
+  "false_negative": 0,
+  "difficulty_accuracy": {
+    "初级": 1.0,
+    "中级": 1.0,
+    "高级": 1.0
+  },
+  "total_samples": 4,
+  "correct_samples": 4,
+  "evaluation_time": "2026-03-27T15:11:03.829646"
+}

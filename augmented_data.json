@@ -38,7 +38,7 @@
       ]
     },
     {
-      "id": "sample_003_rewrite_675",
+      "id": "sample_003_rewrite_2043",
       "prompt": "假如所有学生都学习，并且有些学生学习努力，那么可以得出什么结论？",
       "answer": "有些学生学习努力且所有学生都学习",
       "difficulty": "高级",
@@ -53,7 +53,7 @@
       "augmentation_type": "rewrite"
     },
     {
-      "id": "sample_003_rewrite_1689",
+      "id": "sample_003_rewrite_6833",
       "prompt": "假设所有学生都学习，并且有些学生学习努力，那么可以得出什么结论？",
       "answer": "有些学生学习努力且所有学生都学习",
       "difficulty": "高级",

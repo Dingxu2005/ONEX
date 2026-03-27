@@ -13,6 +13,13 @@ from ml_pipeline.models import ModelBuilder
 from ml_pipeline.training import Trainer
 from ml_pipeline.evaluation import Evaluator
 from ml_pipeline.deployment import Deployer
+from ml_pipeline.utils import (
+    setup_logging,
+    save_json,
+    load_json,
+    format_time,
+    MetricsCalculator,
+)
 
 __all__ = [
     "ConfigManager",
@@ -22,4 +29,9 @@ __all__ = [
     "Trainer",
     "Evaluator",
     "Deployer",
+    "setup_logging",
+    "save_json",
+    "load_json",
+    "format_time",
+    "MetricsCalculator",
 ]
