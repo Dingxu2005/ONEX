@@ -1,0 +1,84 @@
+{
+  "logical_reasoning": [
+    {
+      "id": "sample_001",
+      "prompt": "如果今天下雨，那么我会带伞。今天下雨了。所以，会发生什么？",
+      "answer": "我会带伞",
+      "difficulty": "初级",
+      "domain": "日常逻辑",
+      "reasoning_steps": [
+        "识别前提条件",
+        "应用逻辑规则",
+        "得出结论"
+      ]
+    },
+    {
+      "id": "sample_002",
+      "prompt": "所有的哺乳动物都是温血动物。狗是哺乳动物。所以，狗是什么？",
+      "answer": "狗是温血动物",
+      "difficulty": "中级",
+      "domain": "分类推理",
+      "reasoning_steps": [
+        "理解全称命题",
+        "识别类别关系",
+        "推导结论"
+      ]
+    },
+    {
+      "id": "sample_003",
+      "prompt": "如果所有学生都学习，并且有些学生学习努力，那么可以得出什么结论？",
+      "answer": "有些学生学习努力且所有学生都学习",
+      "difficulty": "高级",
+      "domain": "谓词逻辑",
+      "reasoning_steps": [
+        "分析全称量词",
+        "分析存在量词",
+        "综合两个命题",
+        "得出逻辑结论"
+      ]
+    },
+    {
+      "id": "sample_003_rewrite_675",
+      "prompt": "假如所有学生都学习，并且有些学生学习努力，那么可以得出什么结论？",
+      "answer": "有些学生学习努力且所有学生都学习",
+      "difficulty": "高级",
+      "domain": "谓词逻辑",
+      "reasoning_steps": [
+        "分析全称量词",
+        "分析存在量词",
+        "综合两个命题",
+        "得出逻辑结论"
+      ],
+      "is_augmented": true,
+      "augmentation_type": "rewrite"
+    },
+    {
+      "id": "sample_003_rewrite_1689",
+      "prompt": "假设所有学生都学习，并且有些学生学习努力，那么可以得出什么结论？",
+      "answer": "有些学生学习努力且所有学生都学习",
+      "difficulty": "高级",
+      "domain": "谓词逻辑",
+      "reasoning_steps": [
+        "分析全称量词",
+        "分析存在量词",
+        "综合两个命题",
+        "得出逻辑结论"
+      ],
+      "is_augmented": true,
+      "augmentation_type": "rewrite"
+    }
+  ],
+  "mathematical_reasoning": [
+    {
+      "id": "sample_004",
+      "prompt": "如果 2+2=4，那么 2+2+2 等于多少？",
+      "answer": "6",
+      "difficulty": "初级",
+      "domain": "基础数学",
+      "reasoning_steps": [
+        "理解加法运算",
+        "逐步计算"
+      ]
+    }
+  ]
+}
