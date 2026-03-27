@@ -1,0 +1,14 @@
+{
+  "text_generation": {
+    "single_request_time": 2.055774211883545,
+    "total_time": 20.641201972961426,
+    "throughput": 4.844679109820892
+  },
+  "batch_text_generation": {
+    "batch_request_time": 2.045724391937256,
+    "average_request_time": 0.20457243919372559
+  },
+  "model_optimization": {
+    "optimization_time": 2.054433822631836
+  }
+}
