@@ -1,0 +1,7 @@
+{
+  "quantization_type": "dynamic",
+  "bits": 8,
+  "memory_reduction": "约 50%",
+  "performance_impact": "最小",
+  "quantized_at": "2026-03-27T15:11:06.831517"
+}

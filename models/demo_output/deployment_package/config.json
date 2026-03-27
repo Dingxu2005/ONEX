@@ -1,0 +1,15 @@
+{
+  "model_name": "reasoning_model",
+  "version": "1.0.0",
+  "created_at": "2026-03-27T15:11:06.831886",
+  "requirements": {
+    "python": "3.9+",
+    "torch": ">=1.9.0",
+    "transformers": ">=4.0.0"
+  },
+  "deployment": {
+    "requires_gpu": true,
+    "memory_requirement": "4GB",
+    "inference_speed": "10-15 tokens/秒 (GPU)"
+  }
+}
